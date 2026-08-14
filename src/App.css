@@ -602,19 +602,26 @@ input {
     height: 42px;
   }
 
-  .music-player {
+   .music-player {
     width: 94%;
 
-    bottom: 10px;
+    /* Move player above the bottom edge */
+    bottom: 28px;
 
-    min-height: auto;
+    padding: 10px;
 
-    padding: 12px;
+    display: grid;
 
     grid-template-columns: 1fr;
 
     gap: 10px;
+
+    /* Make sure the complete player is visible */
+    max-height: calc(100vh - 40px);
+
+    overflow: visible;
   }
+
 
   .song-info {
     justify-content: center;
