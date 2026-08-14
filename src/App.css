@@ -606,7 +606,7 @@ input {
     width: 94%;
 
     /* Move player above the bottom edge */
-    bottom: 40px;
+    bottom: 80px;
 
     padding: 10px;
 
